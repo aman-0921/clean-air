@@ -9,8 +9,6 @@ factors. Generative AI explains the plan; the figures come from the engine.
 
 **Author And License**
 
--**Kishan Sah**
-
 
 ## Chosen Vertical
 
